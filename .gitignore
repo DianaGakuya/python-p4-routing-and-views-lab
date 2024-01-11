@@ -64,5 +64,5 @@ __pycache__
 *.db
 instance
 
-.vscode
 Package-lock.json
+config.bat
